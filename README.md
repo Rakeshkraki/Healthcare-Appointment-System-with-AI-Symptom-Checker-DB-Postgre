@@ -1,0 +1,1 @@
+# Healthcare-Appointment-System-with-AI-Symptom-Checker-DB-Postgre
